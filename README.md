@@ -28,7 +28,7 @@ Currency updates need internet.
 
 ## Credits
 
-Fonts: Intel One Mono and IBM Plex Sans, SIL Open Font License 1.1; full notices are in the app under About → Licenses.
+Fonts: Intel One Mono and IBM Plex Sans, SIL Open Font License 1.1. [License notices](LICENSES.txt)
 Exchange rates: [Rates By Exchange Rate API](https://www.exchangerate-api.com), Frankfurter, fawazahmed0 currency-api.
 
 Contact: dtamaster@proton.me
